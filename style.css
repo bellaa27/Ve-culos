@@ -1,0 +1,92 @@
+:root {
+    --rosa: #f06292;
+    --verde-agua: #80deea;
+    --amarelo: #fff176;
+    --roxo-suave: #ce93d8;
+    --branco: #ffffff;
+    --texto: #333;
+  }
+  
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--branco);
+    color: var(--texto);
+  }
+  
+  header {
+    background: linear-gradient(to right, var(--rosa), var(--roxo-suave));
+    color: var(--branco);
+    padding: 30px;
+    text-align: center;
+  }
+  
+  nav {
+    background-color: var(--amarelo);
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+  }
+  
+  nav a {
+    color: var(--texto);
+    text-decoration: none;
+    margin: 0 25px;
+    font-weight: bold;
+    font-size: 1.1em;
+  }
+  
+  nav a:hover {
+    color: var(--rosa);
+  }
+  
+  main {
+    padding: 40px;
+    max-width: 900px;
+    margin: auto;
+  }
+  
+  form {
+    background-color: var(--roxo-suave);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    color: var(--branco);
+  }
+  
+  label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+  }
+  
+  input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1em;
+  }
+  
+  button {
+    background-color: var(--verde-agua);
+    color: var(--texto);
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1em;
+  }
+  
+  button:hover {
+    background-color: #4dd0e1;
+  }
+  
+  footer {
+    background-color: var(--rosa);
+    color: var(--branco);
+    text-align: center;
+    padding: 20px;
+  }
+  

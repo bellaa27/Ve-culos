@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Carros à Venda - REI ROBSON</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .carros {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .carro {
+      background-color: #ce93d8;
+      padding: 20px;
+      border-radius: 10px;
+      color: white;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .carro h3 {
+      margin-top: 0;
+      font-size: 1.4em;
+    }
+
+    .carro p {
+      margin: 8px 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Carros à Venda</h1>
+    <p>Confira os veículos disponíveis para compra</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="reserva.html">Reservas</a>
+    <a href="revisao.html">Revisão</a>
+    <a href="cadastro.html">Cadastro</a>
+    <a href="contato.html">Contato</a>
+  </nav>
+
+  <main>
+    <div class="carros">
+      <div class="carro">
+        <h3>Volkswagen Gol 2020</h3>
+        <p><strong>Preço:</strong> R$ 42.900</p>
+        <p>Compacto, econômico e ideal para o dia a dia.</p>
+      </div>
+
+      <div class="carro">
+        <h3>Chevrolet Tracker 2022</h3>
+        <p><strong>Preço:</strong> R$ 98.500</p>
+        <p>SUV moderno com tecnologia, segurança e conforto.</p>
+      </div>
+
+      <div class="carro">
+        <h3>Fiat Toro 2021</h3>
+        <p><strong>Preço:</strong> R$ 115.000</p>
+        <p>Robusta, espaçosa e perfeita para trabalho e lazer.</p>
+      </div>
+
+      <div class="carro">
+        <h3>Renault Sandero 2019</h3>
+        <p><strong>Preço:</strong> R$ 39.800</p>
+        <p>Espaçoso, ótimo custo-benefício e manutenção acessível.</p>
+      </div>
+
+      <div class="carro">
+        <h3>Hyundai HB20 2021</h3>
+        <p><strong>Preço:</strong> R$ 58.900</p>
+        <p>Design moderno, excelente desempenho e economia.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 REI ROBSON Locadora de Carros. Todos os direitos reservados.
+  </footer>
+</body>
+</html>
